@@ -27,6 +27,7 @@ Statistical output → Variable extraction → Draft narrative → Value-by-valu
 ## Inputs
 
 - The statistical output, table, or figure to convert (complete, not excerpted)
+- The data specification (define.xml or analysis dataset specs), if AI is computing values from datasets rather than working from validated TFLs
 - Context on the analysis population (ITT, mITT, PP) and analysis type
 - Any formatting or style requirements (MedDRA terms for AEs, decimal precision, CI format)
 - The section of the document where this text will appear (for context on appropriate detail level)
@@ -39,6 +40,8 @@ Statistical output → Variable extraction → Draft narrative → Value-by-valu
   </Step>
   <Step title="Capture the critical variables">
     Before generating text, identify what the output contains: treatment arms, endpoints, effect sizes, confidence intervals, p-values, incidence rates, sample sizes. This list becomes your verification checklist.
+
+    If AI is deriving counts or rates from analysis datasets, look up each variable it uses in the data specification. Do not accept a definition inferred from a variable's name or label.
   </Step>
   <Step title="Generate the draft narrative">
     Use AI to convert the output into neutral prose. The instruction is translation, not interpretation: the narrative should say exactly what the table says, in sentence form, without adding meaning or emphasis.
@@ -96,12 +99,17 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
   </Accordion>
   <Accordion title="Values rounded or reformatted">
     The source reports a hazard ratio of 0.683 (95% CI: 0.552–0.845). AI rounds to 0.68 (95% CI: 0.55–0.85). Regulatory documents must reproduce values at the precision reported in the validated output.
+
+    If AI writes code to compute values, check its rounding convention too. Python's default rounding can differ from SAS: in one AI-assisted CSR, switching to the SAS convention changed ten reported values ([Mubashar, 2026](https://medium.com/@misslaiba/writing-a-clinical-study-report-with-ai-what-held-up-and-what-didnt-d211169351cd)).
   </Accordion>
   <Accordion title="Interpretive language added">
     AI writes "Treatment X showed a clinically meaningful improvement" when the source table only presents numerical results. Remove any language that interprets, characterises, or editorialises the data.
   </Accordion>
   <Accordion title="Confidence intervals or p-values omitted">
     AI reports the point estimate but drops the CI or p-value. If the source provides them, the narrative should include them.
+  </Accordion>
+  <Accordion title="Variable read by its name, not its definition">
+    AI assumes a flag such as `ANRIND` means "outside the normal range" because of its name, when the dataset specification defines a stricter threshold. Every count is arithmetically correct and the narrative is still wrong. In one AI-assisted CSR built from the CDISC pilot datasets, this produced a claim of no low chemistry values when there were 372 ([Mubashar, 2026](https://medium.com/@misslaiba/writing-a-clinical-study-report-with-ai-what-held-up-and-what-didnt-d211169351cd)). See [AI Failure Modes](/principles/ai-failure-modes).
   </Accordion>
   <Accordion title="Inconsistent terminology across sections">
     The efficacy narrative uses "overall survival" but the safety narrative uses "survival time" for the same endpoint. Use the protocol-defined term throughout the document.
@@ -121,6 +129,7 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
 <Accordion title="Human review checklist">
 - Every numerical value matches the source output exactly, at the reported precision
 - Values are attributed to the correct treatment arm and population
+- Every variable used to derive a count or rate has been checked against the data specification, not inferred from its name
 - The analysis population (ITT, mITT, PP, safety) is correctly identified
 - No interpretive or promotional language is present
 - Confidence intervals and p-values are included where reported in the source
@@ -136,4 +145,4 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
 
 ---
 
-*Last reviewed: 15 April 2026*
+*Last reviewed: 30 November 2026*

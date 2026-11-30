@@ -5,6 +5,11 @@ description: "Version history and updates to the Medical Writing AI Playbook."
 icon: "list-check"
 ---
 
+## v2.11 — 30 November 2026
+
+- **[AI Failure Modes](/principles/ai-failure-modes) gains an eleventh failure mode: variable misinterpretation.** AI reads a data variable by its name or label, computes correctly from the wrong definition, and every number still traces back to the dataset. The worked example comes from [Laiba Mubashar's AI-assisted CSR](https://medium.com/@misslaiba/writing-a-clinical-study-report-with-ai-what-held-up-and-what-didnt-d211169351cd) built from the public CDISC pilot datasets: the draft used `ANRIND` as an "outside the normal range" flag when the dataset defines it as above 1.5 × ULN, and so stated there were no low chemistry values when there were 372. Added to the summary table
+- **[Convert Statistical Outputs to Narrative](/workflows/convert-stats-to-narrative)**: the data specification is now an input when AI computes from datasets; the "Capture the critical variables" step says to look up each variable's definition rather than infer it; new Common Mistakes entry for variables read by name, and a note on rounding conventions (Python vs SAS); new review checklist item
+
 ## v2.10 — 23 November 2026
 
 - **[Source Grounding](/principles/source-grounding) gains the evidence on fabricated references.** A new section sets out the figures from the *Lancet* audit of 2.5 million biomedical papers ([Topaz et al., 2026](https://doi.org/10.1016/S0140-6736(26)00603-3)): 4,046 fabricated references across 2,810 papers, rising from 1 in 2,828 papers in 2023 to 1 in 277 in the first seven weeks of 2026, with 98.4% of affected papers showing no publisher action. It then draws out what that means for writers: a reference is not a source until you have retrieved and read it, publication does not make a reference list reliable, retraction notices will not warn you, and spot checks miss the problem because most affected papers carry only one or two fabricated references

@@ -110,6 +110,15 @@ Recognising these patterns is the first step in catching them. Pairing AI with s
 
     **How to catch it:** Review output against the relevant code (ABPI, PhRMA, local equivalents). Watch for absolute verbs, superlatives, and reduced safety proportionality.
   </Card>
+  <Card title="11. Variable misinterpretation" icon="database">
+    **What happens:** AI decides what a data variable means from its name or label, then computes correctly from the wrong definition. Every number traces back to the dataset; the statement built on those numbers does not describe the data.
+
+    **Example:** A writer drafted a full CSR with AI from the public CDISC pilot datasets, then compared it with the published CSR. The draft counted abnormal lab values with `ANRIND`, which in that dataset flags values above 1.5 × the upper limit of normal, not values outside the normal range. It stated that no chemistry parameter had a single low value. There were 372 ([Mubashar, 2026](https://medium.com/@misslaiba/writing-a-clinical-study-report-with-ai-what-held-up-and-what-didnt-d211169351cd)).
+
+    **Why it matters:** Value-by-value checks pass, because the arithmetic is right. The error is in meaning, and it often reads as a striking, confident finding.
+
+    **How to catch it:** Check the data specification (define.xml or dataset specs) for every variable that feeds a table or count. Recompute key results independently, and compare with an outside reference where one exists.
+  </Card>
 </CardGroup>
 
 ---
@@ -130,6 +139,7 @@ A compact reference for reviewers and reviewers' reviewers.
 | Population drift | Narrow finding framed as broad | Adaptation, repurposing, PLS | Confirm analysis population and line of therapy |
 | Missing limitations | Caveats stripped from a tidy summary | Summaries, plain language, slide decks | Check for exploratory, post-hoc, or immature data flags |
 | Compliance-sensitive phrasing drift | Scientific wording becomes promotional | Promotional review, MSL and brand materials | Review against applicable promotional code |
+| Variable misinterpretation | Correct arithmetic on the wrong definition | CSR results drafted from analysis datasets | Check each variable against the data specification; recompute independently |
 
 ---
 
@@ -167,4 +177,4 @@ Some of these failure patterns reflect broader behaviours of large language mode
 
 ---
 
-*Last reviewed: 15 April 2026 · 8 min read*
+*Last reviewed: 30 November 2026 · 9 min read*

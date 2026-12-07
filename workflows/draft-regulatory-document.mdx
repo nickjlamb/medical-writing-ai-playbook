@@ -118,6 +118,9 @@ Regulatory documents are highly structured and data-driven. Much of the drafting
   <Accordion title="Untraceable statements">
     AI adds a sentence about the mechanism of action or disease epidemiology that is not in the source documents. Every statement must trace to a specific source. Flag and remove any content that cannot be sourced.
   </Accordion>
+  <Accordion title="Causality stated where the source only gives timing">
+    A safety narrative says an event was "caused by" or "due to" the study drug when the source records only that it followed dosing, or gives the investigator's assessment in different terms. AI fills in causal links because they make a smoother story. Report the temporal sequence neutrally and the causality assessment exactly as recorded. See the safety narrative checks below.
+  </Accordion>
   <Accordion title="Vague quantifiers that won't survive a summary">
     AI writes "most patients completed treatment" or "adverse events were generally mild" and leaves the counts for a table. A human who knows the data fills in the numbers; an AI summarising the section for a reviewer cannot, and may add a judgement of its own. Put the count and any qualifier in the same sentence as the finding. See [Write for the machine reader too](#write-for-the-machine-reader-too).
   </Accordion>
@@ -147,6 +150,18 @@ Regulatory documents are highly structured and data-driven. Much of the drafting
 - Cross-references to other sections, tables, and figures are correct
 - No content from AI training data has entered the document
 - The draft is ready for expert regulatory review, not for direct submission
+</Accordion>
+
+<Accordion title="Extra checks for AI-drafted patient safety narratives">
+Narratives fail in ways that general checks miss. Adapted from Hashim Mansoori's list of recurring errors in AI-drafted narratives ([LinkedIn, December 2026](https://www.linkedin.com/posts/hashim-mansoori-pv_the-7-fatal-mistakes-in-ai-generated-icsr-ugcPost-7534008371100725249-Hj_P/)):
+
+- No causal wording ("caused by", "due to", "resulted from") unless it is the recorded causality assessment; the temporal sequence is stated neutrally
+- Relevant negatives from the source are kept (for example "no history of liver disease"); AI drops them because they look like non-information
+- Events, lab values and dates are in the correct order; admission and discharge values are not mixed up
+- Dose changes are described as recorded (taper, interruption, withdrawal), so dechallenge and rechallenge information stays correct
+- Concomitant medications include over-the-counter and herbal products listed in the source
+- Events use the MedDRA terms from the source, not lay paraphrases
+- Each statement can be traced to a specific source record
 </Accordion>
 
 ---

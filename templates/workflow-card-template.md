@@ -62,7 +62,7 @@
 [Constraints and boundaries]
 ```
 
-## Risks and failure modes
+## Risks and common errors
 
 | Risk | Likelihood | Impact | Mitigation |
 |---|---|---|---|

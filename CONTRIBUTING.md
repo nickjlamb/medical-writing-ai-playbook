@@ -33,7 +33,7 @@ House rules, so contributions read as part of the same document:
 
 **Link out, do not restate.** Policy details change. Cite and link rather than reproducing a table that will be wrong in six months.
 
-**Every workflow card has the same five parts** — the task AI can handle and its boundary, the human verification steps, the risk tier, the prompt pattern, and the failure modes. See any existing card in [`workflows/`](workflows/) for the shape.
+**Every workflow card has the same five parts** — the task AI can handle and its boundary, the human verification steps, the risk tier, the prompt pattern, and the common errors to watch for. See any existing card in [`workflows/`](workflows/) for the shape.
 
 **Voice.** British spelling. Plain language over jargon — the reader is an expert medical writer, not an expert in AI. Say what a thing does before you name it. Short sentences do more work than long ones.
 
@@ -44,7 +44,7 @@ House rules, so contributions read as part of the same document:
 **Keep the homepage "What's new" easy to scan.** Each version gets one short headline line saying what changed, with any detail as sub-bullets underneath (two-space indent, one point per sub-bullet). A version with a single short point can stay on one line. Keep the six most recent versions and drop the oldest; the full detail belongs in `changelog.mdx`. For example:
 
 ```markdown
-- **v2.11** — [AI Failure Modes](/principles/ai-failure-modes) adds variable misinterpretation
+- **v2.11** — [Common AI Errors](/principles/ai-failure-modes) adds variable misinterpretation
   - AI reads a data variable by its name instead of its definition, so every number is right and the conclusion is wrong
   - Real example from an AI-assisted CSR, with a matching check in [Convert Stats to Narrative](/workflows/convert-stats-to-narrative)
 ```

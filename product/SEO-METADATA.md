@@ -30,7 +30,7 @@ Page titles and meta descriptions for search and social sharing. Titles target 5
 ### 1. Summarise a Source Paper
 
 **Title:** Summarise a Source Paper — AI Workflow for Medical Writers
-**Description:** AI-assisted workflow for generating structured summaries from published clinical papers. Low risk. Includes prompt pattern, review checklist, and failure modes.
+**Description:** AI-assisted workflow for generating structured summaries from published clinical papers. Low risk. Includes prompt pattern, review checklist, and common errors.
 
 ### 2. Extract Key Messages from Evidence
 

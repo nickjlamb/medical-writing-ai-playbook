@@ -111,9 +111,9 @@ The defining feature is that *the AI is making decisions about what to do next*,
 
 ---
 
-## Failure modes specific to agents
+## Errors specific to agents
 
-The [AI failure modes](/principles/ai-failure-modes) page covers the core risks. Agents add several patterns on top:
+The [Common AI Errors](/principles/ai-failure-modes) page covers the core risks. Agents add several patterns on top:
 
 - **Cascading errors:** One wrong intermediate step poisons every downstream step. The final output is fluent and confidently wrong.
 - **Reasoning chain fabrication:** The agent's "thinking" can include invented citations or fabricated checks that pass its own verification but fail real verification. Covered in [Choosing Your Model](/principles/choosing-your-model).
@@ -164,7 +164,7 @@ Before commissioning or using an agentic workflow:
     Always cap iterations. Three to five passes is typical. Beyond that, the loop is unlikely to converge and is burning budget.
   </Accordion>
   <Accordion title="Treating agents as a category instead of a pattern">
-    "We're using agents" is not an architecture statement. The pattern (verify-fix vs. plan-execute vs. multi-agent) determines the failure modes, the audit requirements, and the cost profile. Specify the pattern.
+    "We're using agents" is not an architecture statement. The pattern (verify-fix vs. plan-execute vs. multi-agent) determines how it can go wrong, the audit requirements, and the cost profile. Specify the pattern.
   </Accordion>
 </AccordionGroup>
 
@@ -177,7 +177,7 @@ Before commissioning or using an agentic workflow:
 - **[Source grounding](/principles/source-grounding):** Agents do not exempt content from source grounding. Each generation step still needs verifiable source attribution.
 - **[Review and accountability](/principles/review-and-accountability):** The audit-trail requirements apply per agent step, not per overall agent run. Plan logging upfront.
 - **[AI Regulation in Pharma](/principles/ai-regulation):** Some agentic uses (PV signal triage, clinical decision support) cross into high-risk territory under the EU AI Act. Map the use, not the technology.
-- **[AI failure modes](/principles/ai-failure-modes):** Agents inherit single-shot failure modes and add new ones (cascading errors, tool misuse, audit-trail loss).
+- **[Common AI errors](/principles/ai-failure-modes):** Agents inherit the errors of single prompts and add new ones (cascading errors, tool misuse, audit-trail loss).
 
 ---
 

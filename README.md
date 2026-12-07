@@ -82,7 +82,7 @@ Principles decide, workflows execute, and a shared layer of prompts, templates a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg">
-  <img src="assets/architecture-light.svg" alt="How the playbook is organised: five principles govern every workflow; eighteen workflows run left to right across the content lifecycle — evidence (5), drafting (6), adaptation (2), validation (3) and delivery (2); and a shared layer of prompt patterns, templates and tools is reused by every stage. Every workflow card carries the same five parts: the task, the human verification, the risk tier, the prompt pattern and the failure modes." width="100%">
+  <img src="assets/architecture-light.svg" alt="How the playbook is organised: five principles govern every workflow; eighteen workflows run left to right across the content lifecycle — evidence (5), drafting (6), adaptation (2), validation (3) and delivery (2); and a shared layer of prompt patterns, templates and tools is reused by every stage. Every workflow card carries the same five parts: the task, the human verification, the risk tier, the prompt pattern and the common errors." width="100%">
 </picture>
 
 Every workflow card carries the same five parts, which is what makes them auditable rather than anecdotal:
@@ -91,7 +91,7 @@ Every workflow card carries the same five parts, which is what makes them audita
 2. **The verification steps** a human must complete
 3. **The risk tier**, and what sign-off that implies
 4. **The prompt pattern**, source-grounded and reusable
-5. **The failure modes** specific to that task
+5. **The common errors** specific to that task
 
 ### How it builds and ships
 
@@ -181,7 +181,7 @@ Twelve pages covering how to decide, not just what to run.
 | [The Description–Discernment Loop](https://playbook.pharmatools.ai/principles/description-discernment) | Briefing AI properly, and judging output for voice as well as accuracy |
 | [Understanding AI Risk](https://playbook.pharmatools.ai/principles/risk-levels) | Which deliverables sit in which tier |
 | [AI Risk Framework](https://playbook.pharmatools.ai/principles/ai-risk-framework) | The full tiering model and its review requirements |
-| [AI Failure Modes](https://playbook.pharmatools.ai/principles/ai-failure-modes) | Ten predictable ways AI fails on scientific evidence |
+| [Common AI Errors](https://playbook.pharmatools.ai/principles/ai-failure-modes) | Eleven predictable ways AI gets scientific evidence wrong |
 | [Review and Accountability](https://playbook.pharmatools.ai/principles/review-and-accountability) | Sign-off protocols and audit trails |
 | [Declaring AI Use](https://playbook.pharmatools.ai/principles/declaring-ai-use) | Journal, regulator and sponsor disclosure expectations |
 | [AI Regulation in Pharma](https://playbook.pharmatools.ai/principles/ai-regulation) | EU AI Act tiers, transparency duties, provider obligations |

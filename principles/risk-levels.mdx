@@ -1,7 +1,7 @@
 ---
 title: "Understanding AI Risk in Medical Writing"
 sidebarTitle: "Understanding AI Risk"
-description: "Why AI risk varies across medical writing tasks — failure modes, risk factors, and why some tasks demand more human oversight than others."
+description: "Why AI risk varies across medical writing tasks — common errors, risk factors, and why some tasks demand more human oversight than others."
 icon: "gauge"
 ---
 
@@ -47,12 +47,12 @@ The wider the downstream reach, the more important it is that the original AI-as
 
 ---
 
-## Common AI failure modes in medical writing
+## Common AI errors in medical writing
 
 These are the specific ways AI gets things wrong in medical writing. Recognising them is the first step in preventing them.
 
 ### Data transposition
-AI swaps values between treatment arms, confuses primary and secondary endpoints, or attributes a result to the wrong study population. This is the most common and most dangerous failure mode because the output reads fluently. A transposed hazard ratio looks correct unless you check the source.
+AI swaps values between treatment arms, confuses primary and secondary endpoints, or attributes a result to the wrong study population. This is the most common and most dangerous error because the output reads fluently. A transposed hazard ratio looks correct unless you check the source.
 
 ### Meaning drift
 When AI adapts content for a different audience, condenses text, or rephrases a statement, the meaning can shift subtly. "May provide benefit" becomes "provides benefit." "In patients with moderate-to-severe disease" disappears. The output reads naturally, but the evidence no longer supports it.
@@ -87,9 +87,9 @@ If the answer to any of these points toward higher risk, increase the review int
 
 ## Why source grounding is the primary safeguard
 
-Most AI failure modes in medical writing share a common root: the output includes content that cannot be traced to a specific source document. Unsourced claims, training-data context, interpretive conclusions — all enter the document because the AI generated text that was not grounded in the materials it was given.
+Most AI errors in medical writing share a common root: the output includes content that cannot be traced to a specific source document. Unsourced claims, training-data context, interpretive conclusions — all enter the document because the AI generated text that was not grounded in the materials it was given.
 
-[Source grounding](/principles/source-grounding) is the single most effective control against these failures. If every statement in a deliverable traces to a specific source, the failure modes above become detectable during review. If statements enter the document without a source, they become invisible risks.
+[Source grounding](/principles/source-grounding) is the single most effective control against these failures. If every statement in a deliverable traces to a specific source, the errors above become detectable during review. If statements enter the document without a source, they become invisible risks.
 
 ---
 

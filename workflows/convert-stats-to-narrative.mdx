@@ -111,6 +111,9 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
   <Accordion title="Variable read by its name, not its definition">
     AI assumes a flag such as `ANRIND` means "outside the normal range" because of its name, when the dataset specification defines a stricter threshold. Every count is arithmetically correct and the narrative is still wrong. In one AI-assisted CSR built from the CDISC pilot datasets, this produced a claim of no low chemistry values when there were 372 ([Mubashar, 2026](https://medium.com/@misslaiba/writing-a-clinical-study-report-with-ai-what-held-up-and-what-didnt-d211169351cd)). See [AI Failure Modes](/principles/ai-failure-modes).
   </Accordion>
+  <Accordion title="Counts replaced by vague quantifiers">
+    The table shows 54 of 60 participants completed treatment, 22 of them with at least one interruption. AI writes "most participants completed treatment, with some interruptions." The numbers are gone, and a regulator's AI summary of that sentence may drop the interruptions entirely. Keep the counts, and keep qualifiers in the same sentence as the finding: "Of 60 participants, 54 completed treatment, including 22 who interrupted treatment at least once." Example from [Gregory Cuppan](https://www.linkedin.com/posts/gregorycuppan_regulatorywriting-medicalwriting-naturallanguageprocessing-share-7535388277990731776-iGTL/); see [Draft a Regulatory Document](/workflows/draft-regulatory-document#write-for-the-machine-reader-too).
+  </Accordion>
   <Accordion title="Inconsistent terminology across sections">
     The efficacy narrative uses "overall survival" but the safety narrative uses "survival time" for the same endpoint. Use the protocol-defined term throughout the document.
   </Accordion>
@@ -132,6 +135,7 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
 - Every variable used to derive a count or rate has been checked against the data specification, not inferred from its name
 - The analysis population (ITT, mITT, PP, safety) is correctly identified
 - No interpretive or promotional language is present
+- No vague quantifiers (*most, some, majority*) replace the counts in the source; qualifiers sit in the same sentence as the finding they qualify
 - Confidence intervals and p-values are included where reported in the source
 - MedDRA preferred terms are used correctly for adverse events
 - Subgroup and post-hoc results are labelled as such
@@ -145,4 +149,4 @@ Converting tables to text is one of the most repetitive tasks in regulatory writ
 
 ---
 
-*Last reviewed: 30 November 2026*
+*Last reviewed: 7 December 2026*

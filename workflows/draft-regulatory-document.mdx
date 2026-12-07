@@ -54,6 +54,21 @@ Source documents → Document structure → Section drafting → Source verifica
   </Step>
 </Steps>
 
+## Write for the machine reader too
+
+Your first reader may not be a person. FDA has brought application data from across its centres into one platform, HALO, and connected it to its in-house AI assistant, Elsa, so reviewers can query submissions without uploading documents one by one ([FDA, May 2026](https://www.fda.gov/news-events/press-announcements/fda-expands-ai-capabilities-and-completes-data-platform-consolidation)). In Europe, the Swedish Medical Products Agency has offered its generative AI system, REGULUS, to medicines regulators across the EU/EEA ([Läkemedelsverket, July 2025](https://via.tt.se/pressmeddelande/3992902/lakemedelsverket-erbjuder-generativ-ai-till-lakemedelsmyndigheter-i-eu)). An assessor's first look at a section may increasingly be an AI summary of it.
+
+Summaries compress, and compression drops the detail a reviewer needs to judge a finding. Gregory Cuppan's example ([LinkedIn, December 2026](https://www.linkedin.com/posts/gregorycuppan_regulatorywriting-medicalwriting-naturallanguageprocessing-share-7535388277990731776-iGTL/)): a study report says 54 of 60 participants completed treatment and 22 of those 54 interrupted it at least once. A summary becomes "most participants completed treatment, although some required an interruption": the counts are gone, and "required" adds a judgement the report never made. A summary of summaries becomes "most participants completed treatment", and the interruptions disappear altogether.
+
+The defence is in the drafting:
+
+- **Keep the count next to the claim.** Write "Of 60 participants, 54 completed treatment, including 22 who interrupted treatment at least once", not "most completed treatment" with the numbers in a later sentence or a table.
+- **Avoid vague quantifiers and characterisations** such as *most, some, majority, similar, generally, robust, extensive*. A reader who knows the data supplies the numbers; a summariser cannot.
+- **Keep qualifiers in the same sentence as the finding they qualify.** A caveat in the next paragraph is the first thing a summary drops.
+- **Ask of each summary paragraph:** which detail, if lost, would change what a reviewer concludes? Make sure that detail cannot be separated from the sentence it belongs to.
+
+AI drafts lean towards exactly these vague words, so this check matters most on AI-assisted text.
+
 ## Output
 
 A structured regulatory document section (or full document draft) with neutral, evidence-based prose that follows the required template and can be traced to specific source documents. The output is a working draft ready for expert review and revision, not a submission-ready document.
@@ -103,6 +118,9 @@ Regulatory documents are highly structured and data-driven. Much of the drafting
   <Accordion title="Untraceable statements">
     AI adds a sentence about the mechanism of action or disease epidemiology that is not in the source documents. Every statement must trace to a specific source. Flag and remove any content that cannot be sourced.
   </Accordion>
+  <Accordion title="Vague quantifiers that won't survive a summary">
+    AI writes "most patients completed treatment" or "adverse events were generally mild" and leaves the counts for a table. A human who knows the data fills in the numbers; an AI summarising the section for a reviewer cannot, and may add a judgement of its own. Put the count and any qualifier in the same sentence as the finding. See [Write for the machine reader too](#write-for-the-machine-reader-too).
+  </Accordion>
   <Accordion title="Structure does not match guidance">
     AI generates a logical narrative structure, but it does not follow the required ICH or sponsor template. Always draft into the prescribed structure, not a structure AI invents. Confirm section headings, numbering, and content requirements against the template before drafting.
   </Accordion>
@@ -123,6 +141,7 @@ Regulatory documents are highly structured and data-driven. Much of the drafting
 - Every statement can be traced to a specific source (table, listing, protocol, or report)
 - No AI-generated interpretation or editorial language is present
 - Safety data is reported neutrally without softening or minimisation
+- No vague quantifiers (*most, some, majority, generally*) stand in for counts; key findings keep their numbers and qualifiers in the same sentence
 - Terminology is consistent with the protocol and SAP throughout
 - The document structure follows the required template or guidance
 - Cross-references to other sections, tables, and figures are correct
@@ -136,4 +155,4 @@ Regulatory documents are highly structured and data-driven. Much of the drafting
 
 ---
 
-*Last reviewed: 15 April 2026*
+*Last reviewed: 7 December 2026*

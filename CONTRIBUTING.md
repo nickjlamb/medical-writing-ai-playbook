@@ -41,6 +41,14 @@ House rules, so contributions read as part of the same document:
 
 **No unsourced time savings.** Estimates on workflow pages are per deliverable and should reflect real practice.
 
+**Keep the homepage "What's new" easy to scan.** Each version gets one short headline line saying what changed, with any detail as sub-bullets underneath (two-space indent, one point per sub-bullet). A version with a single short point can stay on one line. Keep the six most recent versions and drop the oldest; the full detail belongs in `changelog.mdx`. For example:
+
+```markdown
+- **v2.11** — [AI Failure Modes](/principles/ai-failure-modes) adds variable misinterpretation
+  - AI reads a data variable by its name instead of its definition, so every number is right and the conclusion is wrong
+  - Real example from an AI-assisted CSR, with a matching check in [Convert Stats to Narrative](/workflows/convert-stats-to-narrative)
+```
+
 ## Running it locally
 
 ```bash
@@ -65,6 +73,7 @@ npm run build:pdf
 - [ ] Relative links resolve (`.mdx` files, not `.md`)
 - [ ] `npx mint dev` renders it without errors
 - [ ] Changelog entry added, if the change is substantive
+- [ ] Homepage "What's new" updated for a new version: headline plus sub-bullets, six most recent versions
 - [ ] British spelling
 
 ## Licence
